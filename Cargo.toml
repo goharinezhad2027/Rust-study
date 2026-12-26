@@ -9,4 +9,10 @@ path = "src/scheduler.rs"
 [[bin]]
 name = "week3"
 path = "src/week3.rs"
+
+
+[[bin]]
+name = "week4"
+path = "src/week4.rs"
+
 [dependencies]
