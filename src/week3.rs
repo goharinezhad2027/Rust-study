@@ -1,17 +1,19 @@
-fn change_name(name: &mut String) {
-    name.push_str(" OS");
-}
+ fn add_os( program: &mut String){
+     program.push_str(" os");
+ }
 
-fn print_name(name: &String) {
-    println!("Current name: {}", name);
-}
+ fn print_str(program: &String ){
 
+    println!("{}",program);
+ }
 fn main() {
-    let mut language = String::from("Rust");
 
-    print_name(&language);
 
-    change_name(&mut language);
+    let mut program = String::from("system programing in");
 
-    print_name(&language);
+    print_str(&program);
+
+    add_os(&mut program);
+
+    print_str(&program);
 }
